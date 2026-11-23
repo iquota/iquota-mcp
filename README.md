@@ -47,6 +47,18 @@ the property, dates, total price, cancellation policy and payment terms
 and get the traveller's confirmation. Never ask the traveller for card
 details: payment is collected by the property.
 
+## Testing
+
+Search with destination `demo` to get a demonstration property. The whole
+flow, including `book_hotel` and `cancel_booking`, runs there as test
+bookings: no real stay and no emails are sent. Please do not make test
+bookings on real properties.
+
+## Agent skill
+
+`skills/iquota-hotels/SKILL.md` is an Agent Skill that teaches an
+assistant how to search and book with this server.
+
 ## Contact
 
 hello@iquota.io · https://iquota.io
