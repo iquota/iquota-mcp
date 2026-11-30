@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "iquota-hotels": {
+      "type": "http",
+      "url": "https://iquota.io/mcp"
+    }
+  }
+}

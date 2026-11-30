@@ -23,6 +23,16 @@ operated by iQuota and its source code is not published here.
 | `get_booking` | Look up a booking |
 | `cancel_booking` | Cancel a booking under the property's cancellation policy |
 
+## Claude plugin
+
+This repository is also a Claude plugin (`iquota-hotels`): it bundles the
+hosted MCP server above (`.mcp.json`) and the `iquota-hotels` skill, which
+tells Claude how to search, re-check the price and book only after the
+traveller confirms. It runs no code on your machine and needs no account or
+API key. The only service it talks to is `https://iquota.io/mcp`.
+
+For testing, search the destination `demo`: bookings there are test bookings.
+
 ## Configuration
 
 Add it as a remote MCP server in your client, for example in VS Code
