@@ -19,9 +19,9 @@ operated by iQuota and its source code is not published here.
 | `search_hotels` | Search by destination, dates and guests; live availability and prices |
 | `get_hotel` | Property details, the property's own photos, policies |
 | `check_rate` | Re-quote a rate before booking (final price, cancellation, payment terms) |
-| `book_hotel` | Book after the traveller has explicitly confirmed |
-| `get_booking` | Look up a booking |
-| `cancel_booking` | Cancel a booking under the property's cancellation policy |
+| `book_hotel` | Book after the traveller has explicitly confirmed; returns the traveller's secure link to view or cancel |
+| `get_booking` | Returns the link to the iQuota page where the traveller views their booking (no booking details) |
+| `cancel_booking` | Returns the link to the iQuota page where the traveller cancels it themselves (fee shown first) |
 
 ## Claude plugin
 
@@ -59,10 +59,18 @@ details: payment is collected by the property.
 
 ## Testing
 
-Search with destination `demo` to get a demonstration property. The whole
-flow, including `book_hotel` and `cancel_booking`, runs there as test
-bookings: no real stay and no emails are sent. Please do not make test
-bookings on real properties.
+Search with destination `demo` to get a demonstration property.
+`book_hotel` makes test bookings there: no real stay and no emails are
+sent. Open the returned `manage_url` to view or cancel the test booking.
+Please do not make test bookings on real properties.
+
+## Viewing and cancelling bookings
+
+The public server needs no sign-in, so its tools never take a traveller's
+email to look a booking up and never return booking details. `book_hotel`
+returns `manage_url`, the traveller's own secure link; `get_booking` and
+`cancel_booking` return the link to https://iquota.io/reserva, where the
+traveller identifies themselves and views or cancels the booking.
 
 ## Agent skill
 
