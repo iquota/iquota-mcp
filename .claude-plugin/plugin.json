@@ -1,5 +1,6 @@
 {
   "name": "iquota-hotels",
+  "displayName": "iQuota Hotels",
   "version": "1.0.0",
   "description": "Search live availability and book independent hotels, apartments and villas directly with the property, through the iQuota MCP server. No account or API key needed; the traveller pays the property.",
   "author": {
@@ -8,6 +9,10 @@
     "url": "https://iquota.io"
   },
   "homepage": "https://iquota.io/ai",
+  "repository": "https://github.com/iquota/iquota-mcp",
+  "documentationUrl": "https://iquota.io/ai",
+  "supportUrl": "https://iquota.io/support",
+  "termsOfServiceUrl": "https://iquota.io/terms",
   "license": "MIT",
   "keywords": [
     "travel",
