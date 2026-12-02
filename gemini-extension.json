@@ -1,0 +1,11 @@
+{
+  "name": "iquota-hotels",
+  "version": "1.0.1",
+  "description": "Search live availability and book independent hotels, apartments and villas direct with the property. Hosted MCP server, no API key; the traveler pays at the property.",
+  "mcpServers": {
+    "iquota-hotels": {
+      "httpUrl": "https://iquota.io/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}

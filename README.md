@@ -33,6 +33,22 @@ API key. The only service it talks to is `https://iquota.io/mcp`.
 
 For testing, search the destination `demo`: bookings there are test bookings.
 
+## Agent plugin (GitHub Copilot, VS Code, Kiro)
+
+The repository root is also an [Agent Plugins 1.0.0](https://agent-plugins.org) plugin: `plugin.json` and `mcp.json`
+(the hosted server at `https://iquota.io/mcp`, Streamable HTTP) plus the `iquota-hotels` skill in `skills/`.
+In Kiro: Powers panel → Add Custom Power → Import power from GitHub, with this repository's URL.
+
+## Gemini CLI extension
+
+`gemini-extension.json` connects Gemini CLI to the hosted server (`httpUrl`), with `GEMINI.md` as context:
+
+```
+gemini extensions install https://github.com/iquota/iquota-mcp
+```
+
+A 400×400 logo is in `assets/logo-400.png`.
+
 ## Configuration
 
 Add it as a remote MCP server in your client, for example in VS Code

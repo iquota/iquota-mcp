@@ -1,0 +1,28 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "iquota-hotels",
+  "description": "Search live availability and official rates of independent hotels, apartments and villas and book direct with the property. Bundles the hosted iQuota MCP server and the iquota-hotels skill. No account or API key; the traveler pays at the property.",
+  "version": "1.0.1",
+  "keywords": [
+    "travel",
+    "hotels",
+    "booking",
+    "direct-booking",
+    "vacation-rentals",
+    "mcp"
+  ],
+  "author": {
+    "name": "iQuota",
+    "url": "https://iquota.io"
+  },
+  "homepage": "https://iquota.io/ai",
+  "repository": "https://github.com/iquota/iquota-mcp",
+  "license": "MIT",
+  "extensions": {
+    "com.github.awesome-copilot": {
+      "skills": [
+        "./skills/iquota-hotels/"
+      ]
+    }
+  }
+}
