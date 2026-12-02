@@ -96,3 +96,9 @@ assistant how to search and book with this server.
 ## Contact
 
 hello@iquota.io · https://iquota.io
+
+## Privacy and support
+
+- Privacy policy: https://iquota.io/privacy
+- Terms: https://iquota.io/terms
+- Support: https://iquota.io/support or hello@iquota.io
