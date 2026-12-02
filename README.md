@@ -13,6 +13,16 @@ Ask your AI assistant, once iQuota Hotels is connected:
 - *"Show me the cancellation policy and final price before I book."*
 - Reviewers and developers: *"Search the destination demo for next weekend and make a test booking."*
 
+## See it in action
+
+A real search in Claude (Zahara de los Atunes, June 2027). Nothing was booked.
+
+| Live rates and the property's own photos | Minimum stay? It offers the right dates | Final price re-checked, pay at the property |
+|---|---|---|
+| ![Search results in Claude](assets/demo/01-search.jpg) | ![Minimum stay offer](assets/demo/02-minimum-stay.jpg) | ![Final price and cancellation policy](assets/demo/03-final-price.jpg) |
+
+30-second walkthrough: [assets/demo/iquota-demo-en.mp4](assets/demo/iquota-demo-en.mp4)
+
 ## Connect
 
 - Server name in the MCP Registry: `io.iquota/hotels`
