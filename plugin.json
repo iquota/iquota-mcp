@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "iquota-hotels",
-  "description": "Search live availability and official rates of independent hotels, apartments and villas and book direct with the property. Bundles the hosted iQuota MCP server and the iquota-hotels skill. No account or API key; the traveler pays at the property.",
+  "description": "Search live availability and official prices of independent hotels, apartments and villas, check the final price and cancellation policy, and book direct with the property. No account, no card details: the guest pays at the hotel. Bundles the hosted iQuota MCP server and the iquota-hotels skill.",
   "version": "1.0.1",
   "keywords": [
     "travel",

@@ -1,8 +1,19 @@
 # iQuota Hotels — MCP server
 
-Remote MCP server for booking independent hotels, apartments and villas
-that are contracted directly with their owners. No commission for the
-property; the traveller pays at the property.
+**Book independent hotels direct, at official rates. Pay at the property.**
+
+Search live availability and official prices of independent hotels, apartments and villas, check the final price and cancellation policy, and book direct with the property. No account, no card details: the guest pays at the hotel.
+
+## Try it
+
+Ask your AI assistant, once iQuota Hotels is connected:
+
+- *"Find a place to stay in Zahara de los Atunes for 4 nights in June for 2 adults and a child."*
+- *"Where can I stay near Tarifa for the total solar eclipse of 2 August 2027?"*
+- *"Show me the cancellation policy and final price before I book."*
+- Reviewers and developers: *"Search the destination demo for next weekend and make a test booking."*
+
+## Connect
 
 - Server name in the MCP Registry: `io.iquota/hotels`
 - Endpoint (Streamable HTTP, no sign-in): `https://iquota.io/mcp`
