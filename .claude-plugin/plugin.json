@@ -1,7 +1,7 @@
 {
   "name": "iquota-hotels",
   "displayName": "iQuota Hotels",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "Search live availability and book independent hotels, apartments and villas directly with the property, through the iQuota MCP server. The traveller pays the property.",
   "author": {
     "name": "iQuota",
