@@ -5,7 +5,6 @@
   "description": "Search live availability and book independent hotels, apartments and villas directly with the property, through the iQuota MCP server. No account or API key needed; the traveller pays the property.",
   "author": {
     "name": "iQuota",
-    "email": "hello@iquota.io",
     "url": "https://iquota.io"
   },
   "homepage": "https://iquota.io/ai",
