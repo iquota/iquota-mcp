@@ -4,10 +4,9 @@ Claude plugin for finding and booking independent hotels, apartments and
 villas that contract directly with their owners. No commission for the
 property; the traveller pays at the property.
 
-The plugin bundles the hosted iQuota MCP server and the `iquota-hotels`
-skill. It runs no code on your machine and needs no account or API key.
-The website, documentation, support and privacy policy are listed in the
-plugin's metadata.
+The plugin brings the iQuota hotel tools and the `iquota-hotels` skill,
+which tells Claude how to search, re-check the price and book only after
+the traveller confirms.
 
 ## Tools
 
@@ -42,7 +41,3 @@ return booking details. `book_hotel` returns `manage_url`, the traveller's
 own secure link; `get_booking` and `cancel_booking` return the link to the
 iQuota page where the traveller identifies themselves and views or cancels
 the booking.
-
-## License
-
-MIT. See `LICENSE`.

@@ -5,7 +5,7 @@ description: Search live availability and book independent hotels, apartments an
 
 # iQuota Hotels
 
-iQuota publishes independent hotels, apartments and villas that contract directly with their owners. Prices and availability are live. The traveller pays the property; iQuota never takes card details. The iQuota tools come with this plugin and need no account or API key.
+iQuota publishes independent hotels, apartments and villas that contract directly with their owners. Prices and availability are live. The traveller pays the property; iQuota never takes card details. The iQuota tools come with this plugin.
 
 ## Tools
 
