@@ -1,4 +1,6 @@
 # iQuota Hotels
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-iquota-iquota-mcp-68e31965/badge.svg)](https://www.tensorblock.co/mcp/servers/github-iquota-iquota-mcp-68e31965)
+
 
 Find and book independent hotels, apartments and villas that contract
 directly with their owners. No commission for the property; the traveller
